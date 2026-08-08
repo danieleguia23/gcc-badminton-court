@@ -1,0 +1,1051 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GCC Badminton Court</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+    <a href="#" class="brand" onclick="showPage('home'); return false;">
+
+        <img src="court" alt="GCC Logo">
+
+        <span>
+            <strong>GCC</strong>
+            <small>BADMINTON COURT</small>
+        </span>
+
+    </a>
+
+
+    <nav>
+
+        <button onclick="showPage('home')">
+            Home
+        </button>
+
+        <button onclick="showPage('date')">
+            Book a Court
+        </button>
+
+        <button>
+            About
+        </button>
+
+    </nav>
+
+</header>
+
+
+<main>
+
+
+<!-- ================= HOME ================= -->
+
+<section id="home" class="page active">
+
+    <div class="hero">
+
+        <div class="hero-copy">
+
+            <p class="eyebrow">
+                GCC SPORTS FACILITY
+            </p>
+
+            <h1>
+          Where life,<br>
+          faith, and wellness<br>
+          collide.
+</h1>
+            </h1>
+
+            <p>
+                Book your badminton court easily
+                and play your best game at GCC.
+            </p>
+
+            <button
+                class="primary-btn"
+                onclick="showPage('date')">
+
+                Book a Court Now
+                <span>›</span>
+
+            </button>
+
+        </div>
+
+
+        <div class="hero-art">
+
+            <div class="hero-badge">
+
+                5 COURTS
+
+                <small>
+                    ₱250 / HOUR
+                </small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= DATE ================= -->
+
+<section id="date" class="page">
+
+
+    <div class="steps">
+
+        <div class="step active">
+            <b>1</b>
+            <span>Date</span>
+        </div>
+
+        <i></i>
+
+        <div class="step">
+            <b>2</b>
+            <span>Time</span>
+        </div>
+
+        <i></i>
+
+        <div class="step">
+            <b>3</b>
+            <span>Court</span>
+        </div>
+
+        <i></i>
+
+        <div class="step">
+            <b>4</b>
+            <span>Review</span>
+        </div>
+
+        <i></i>
+
+        <div class="step">
+            <b>5</b>
+            <span>Payment</span>
+        </div>
+
+        <i></i>
+
+        <div class="step">
+            <b>6</b>
+            <span>Confirmation</span>
+        </div>
+
+    </div>
+
+
+    <div class="section-heading">
+
+        <p class="eyebrow">
+            STEP 1
+        </p>
+
+        <h1>
+            Choose a Date
+        </h1>
+
+        <p>
+            Select a date to see available time slots.
+        </p>
+
+    </div>
+
+
+    <div class="calendar-card">
+
+        <div class="calendar-top">
+
+            <button onclick="changeMonth(-1)">
+                ‹
+            </button>
+
+            <h2 id="monthTitle">
+                May 2026
+            </h2>
+
+            <button onclick="changeMonth(1)">
+                ›
+            </button>
+
+        </div>
+
+
+        <div class="weekdays">
+
+            <span>Sun</span>
+            <span>Mon</span>
+            <span>Tue</span>
+            <span>Wed</span>
+            <span>Thu</span>
+            <span>Fri</span>
+            <span>Sat</span>
+
+        </div>
+
+
+        <div
+            id="calendar"
+            class="calendar">
+        </div>
+
+
+        <div class="legend">
+
+            <span>
+                <b class="green-dot"></b>
+                Available
+            </span>
+
+            <span>
+                <b class="red-dot"></b>
+                Fully Booked
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= TIME ================= -->
+
+<section id="time" class="page">
+
+
+    <div class="steps">
+
+        <div class="step active">
+            <b>1</b>
+            <span>Date</span>
+        </div>
+
+        <i></i>
+
+        <div class="step active">
+            <b>2</b>
+            <span>Time</span>
+        </div>
+
+        <i></i>
+
+        <div class="step">
+            <b>3</b>
+            <span>Court</span>
+        </div>
+
+        <i></i>
+
+        <div class="step">
+            <b>4</b>
+            <span>Review</span>
+        </div>
+
+        <i></i>
+
+        <div class="step">
+            <b>5</b>
+            <span>Payment</span>
+        </div>
+
+        <i></i>
+
+        <div class="step">
+            <b>6</b>
+            <span>Confirmation</span>
+        </div>
+
+    </div>
+
+
+    <div class="section-heading">
+
+        <p class="eyebrow">
+            STEP 2
+        </p>
+
+        <h1>
+            Choose a Time
+        </h1>
+
+        <p>
+            Each booking is ₱250 per hour.
+        </p>
+
+    </div>
+
+
+    <div class="content-card two-col">
+
+
+        <div>
+
+            <div class="date-chip">
+
+                ▣
+
+                <span id="selectedDateText">
+                    —
+                </span>
+
+            </div>
+
+
+            <div
+                id="timeGrid"
+                class="time-grid">
+            </div>
+
+        </div>
+
+
+        <aside class="selection-box">
+
+            <h3>
+                Your Selection
+            </h3>
+
+
+            <p>
+                ▣
+                <span id="summaryDate">
+                    —
+                </span>
+            </p>
+
+
+            <p>
+                ◷
+                <span id="summaryTime">
+                    —
+                </span>
+            </p>
+
+
+            <p>
+                ▤
+                <span id="summaryCourt">
+                    —
+                </span>
+            </p>
+
+
+            <p>
+                ◇ ₱250 / hour
+            </p>
+
+
+            <button
+                class="primary-btn full"
+                onclick="goToCourt()">
+
+                Continue
+
+            </button>
+
+
+            <button
+                class="secondary-btn full"
+                onclick="showPage('date')">
+
+                Back
+
+            </button>
+
+        </aside>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= COURT ================= -->
+
+<section id="court" class="page">
+
+
+    <div class="steps">
+
+        <div class="step active">
+            <b>1</b>
+            <span>Date</span>
+        </div>
+
+        <i></i>
+
+        <div class="step active">
+            <b>2</b>
+            <span>Time</span>
+        </div>
+
+        <i></i>
+
+        <div class="step active">
+            <b>3</b>
+            <span>Court</span>
+        </div>
+
+        <i></i>
+
+        <div class="step">
+            <b>4</b>
+            <span>Review</span>
+        </div>
+
+        <i></i>
+
+        <div class="step">
+            <b>5</b>
+            <span>Payment</span>
+        </div>
+
+        <i></i>
+
+        <div class="step">
+            <b>6</b>
+            <span>Confirmation</span>
+        </div>
+
+    </div>
+
+
+    <div class="section-heading">
+
+        <p class="eyebrow">
+            STEP 3
+        </p>
+
+        <h1>
+            Choose a Court
+        </h1>
+
+        <p>
+            All five courts are ₱250 per hour.
+        </p>
+
+    </div>
+
+
+    <div class="content-card two-col">
+
+
+        <div
+            id="courtList"
+            class="court-list">
+        </div>
+
+
+        <aside class="selection-box">
+
+            <h3>
+                Your Selection
+            </h3>
+
+
+            <p>
+                ▣
+                <span id="courtDate">
+                    —
+                </span>
+            </p>
+
+
+            <p>
+                ◷
+                <span id="courtTime">
+                    —
+                </span>
+            </p>
+
+
+            <p>
+                ▤
+                <span id="courtSummary">
+                    —
+                </span>
+            </p>
+
+
+            <p>
+                ◇ ₱250 / hour
+            </p>
+
+
+            <button
+                class="primary-btn full"
+                onclick="goToReview()">
+
+                Continue
+
+            </button>
+
+
+            <button
+                class="secondary-btn full"
+                onclick="showPage('time')">
+
+                Back
+
+            </button>
+
+        </aside>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= REVIEW ================= -->
+
+<section id="review" class="page">
+
+
+    <div class="steps">
+
+        <div class="step active">
+            <b>1</b>
+            <span>Date</span>
+        </div>
+
+        <i></i>
+
+        <div class="step active">
+            <b>2</b>
+            <span>Time</span>
+        </div>
+
+        <i></i>
+
+        <div class="step active">
+            <b>3</b>
+            <span>Court</span>
+        </div>
+
+        <i></i>
+
+        <div class="step active">
+            <b>4</b>
+            <span>Review</span>
+        </div>
+
+        <i></i>
+
+        <div class="step">
+            <b>5</b>
+            <span>Payment</span>
+        </div>
+
+        <i></i>
+
+        <div class="step">
+            <b>6</b>
+            <span>Confirmation</span>
+        </div>
+
+    </div>
+
+
+    <div class="section-heading">
+
+        <p class="eyebrow">
+            STEP 4
+        </p>
+
+        <h1>
+            Review Booking
+        </h1>
+
+        <p>
+            Please check your booking details.
+        </p>
+
+    </div>
+
+
+    <div class="content-card review-card">
+
+
+        <div class="summary-line">
+
+            <span>
+                ▣ Date
+            </span>
+
+            <b id="reviewDate">
+                —
+            </b>
+
+        </div>
+
+
+        <div class="summary-line">
+
+            <span>
+                ◷ Time
+            </span>
+
+            <b id="reviewTime">
+                —
+            </b>
+
+        </div>
+
+
+        <div class="summary-line">
+
+            <span>
+                ▤ Court
+            </span>
+
+            <b id="reviewCourt">
+                —
+            </b>
+
+        </div>
+
+
+        <div class="summary-line">
+
+            <span>
+                ◇ Rate
+            </span>
+
+            <b>
+                ₱250 / hour
+            </b>
+
+        </div>
+
+
+        <div class="total-line">
+
+            <span>
+                Total
+            </span>
+
+            <b id="reviewTotal">
+                ₱250
+            </b>
+
+        </div>
+
+
+        <div class="actions">
+
+            <button
+                class="secondary-btn"
+                onclick="showPage('court')">
+
+                Back
+
+            </button>
+
+
+            <button
+                class="primary-btn"
+                onclick="showPage('payment')">
+
+                Proceed to Payment
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= PAYMENT ================= -->
+
+<section id="payment" class="page">
+
+
+    <div class="steps">
+
+        <div class="step active">
+            <b>1</b>
+            <span>Date</span>
+        </div>
+
+        <i></i>
+
+        <div class="step active">
+            <b>2</b>
+            <span>Time</span>
+        </div>
+
+        <i></i>
+
+        <div class="step active">
+            <b>3</b>
+            <span>Court</span>
+        </div>
+
+        <i></i>
+
+        <div class="step active">
+            <b>4</b>
+            <span>Review</span>
+        </div>
+
+        <i></i>
+
+        <div class="step active">
+            <b>5</b>
+            <span>Payment</span>
+        </div>
+
+        <i></i>
+
+        <div class="step">
+            <b>6</b>
+            <span>Confirmation</span>
+        </div>
+
+    </div>
+
+
+    <div class="section-heading">
+
+        <p class="eyebrow">
+            STEP 5
+        </p>
+
+        <h1>
+            Payment
+        </h1>
+
+        <p>
+            Enter your details to complete the booking.
+        </p>
+
+    </div>
+
+
+    <div class="payment-grid">
+
+
+        <div class="content-card">
+
+            <h3>
+                Customer Information
+            </h3>
+
+
+            <label>
+
+                Full Name
+
+                <input
+                    id="customerName"
+                    type="text"
+                    placeholder="Juan Dela Cruz">
+
+            </label>
+
+
+            <label>
+
+                Email Address
+
+                <input
+                    type="email"
+                    placeholder="juan@email.com">
+
+            </label>
+
+
+            <label>
+
+                Mobile Number
+
+                <input
+                    type="tel"
+                    placeholder="09XX XXX XXXX">
+
+            </label>
+
+
+            <label>
+
+                Payment Method
+
+                <select>
+
+                    <option>
+                        GCash
+                    </option>
+
+                    <option>
+                        Maya
+                    </option>
+
+                    <option>
+                        Credit / Debit Card
+                    </option>
+
+                </select>
+
+            </label>
+
+
+            <button
+                class="primary-btn full"
+                onclick="completeBooking()">
+
+                Pay & Confirm Booking
+
+            </button>
+
+        </div>
+
+
+
+        <div class="content-card order-summary">
+
+            <h3>
+                Booking Summary
+            </h3>
+
+
+            <div class="summary-line">
+
+                <span>
+                    ▣ Date
+                </span>
+
+                <b id="paymentDate">
+                    —
+                </b>
+
+            </div>
+
+
+            <div class="summary-line">
+
+                <span>
+                    ◷ Time
+                </span>
+
+                <b id="paymentTime">
+                    —
+                </b>
+
+            </div>
+
+
+            <div class="summary-line">
+
+                <span>
+                    ▤ Court
+                </span>
+
+                <b id="paymentCourt">
+                    —
+                </b>
+
+            </div>
+
+
+            <div class="total-line">
+
+                <span>
+                    Total
+                </span>
+
+                <b>
+                    ₱250
+                </b>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= CONFIRMATION ================= -->
+
+<section id="confirmation" class="page">
+
+
+    <div class="confirmation">
+
+
+        <div class="confirm-icon">
+            ✓
+        </div>
+
+
+        <p class="eyebrow">
+            BOOKING COMPLETE
+        </p>
+
+
+        <h1>
+            Booking Confirmed!
+        </h1>
+
+
+        <p>
+            Your badminton court has been successfully booked.
+        </p>
+
+
+        <div class="booking-id">
+
+            Booking ID
+
+            <br>
+
+            <strong>
+                GCC-<span id="bookingNumber"></span>
+            </strong>
+
+        </div>
+
+
+        <div class="content-card confirm-details">
+
+
+            <div class="summary-line">
+
+                <span>
+                    Date
+                </span>
+
+                <b id="confirmDate">
+                    —
+                </b>
+
+            </div>
+
+
+            <div class="summary-line">
+
+                <span>
+                    Time
+                </span>
+
+                <b id="confirmTime">
+                    —
+                </b>
+
+            </div>
+
+
+            <div class="summary-line">
+
+                <span>
+                    Court
+                </span>
+
+                <b id="confirmCourt">
+                    —
+                </b>
+
+            </div>
+
+
+            <div class="summary-line">
+
+                <span>
+                    Amount Paid
+                </span>
+
+                <b>
+                    ₱250
+                </b>
+
+            </div>
+
+
+        </div>
+
+
+        <button
+            class="primary-btn"
+            onclick="showPage('home')">
+
+            Back to Home
+
+        </button>
+
+    </div>
+
+</section>
+
+
+</main>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="brand footer-brand">
+
+        <img src="court.jpg" alt="GCC">
+
+        <span>
+
+            <strong>
+                GCC
+            </strong>
+
+            <small>
+                BADMINTON COURT
+            </small>
+
+        </span>
+
+    </div>
+
+
+    <span>
+        © 2026 GCC Badminton Court. All rights reserved.
+    </span>
+
+
+    <div>
+        ●　◎　⌖
+    </div>
+
+</footer>
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
